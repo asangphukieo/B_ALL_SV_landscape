@@ -71,4 +71,7 @@ bash scripts/screen_OGM.sh samples_ogm.tsv ref/cgc_v102_genes.txt [previous_long
 
 Fig. 4B: 54 benign only / 5 both / 11 B-ALL only (CSMD3, FAT3, GPHN, PBX1, PTPRD). Fig. 5: 16 genes, 23 tiles.
 
+## VCF file containinig all SVs that pass the criteria are provided 
+The ONT and OGM results are in folder — [`filtered_vcf`](filtered_vcf)
+
 
