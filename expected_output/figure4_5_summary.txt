@@ -1,0 +1,23 @@
+Figure 4A  sample  ONT_only/shared/OGM_only  shared genes
+  AR001   53/6/26  CRTC3, FAT3, GPHN, LSM14A, PTPRD, SGK1
+  AR002   89/6/13  CSMD3, GPHN, GTF2I, IKBKB, PTPRD, TFRC
+  ANR003  74/4/19  BCL9, FAT3, TFRC, TP63
+  ANR004  74/7/21  CRTC1, ELN, GPHN, PBX1, PTPRD, SPECC1, TFRC
+Figure 4B  benign_only/overlap/B-ALL_only = 54/5/11  overlap: CSMD3, FAT3, GPHN, PBX1, PTPRD
+Figure 5 tiles (ONT type):
+   BCL9 {'ANR003': 'BND'} 
+   CRTC1 {'ANR004': 'INS'} 
+   CRTC3 {'AR001': 'BND'} 
+   CSMD3 {'AR002': 'BND'} †
+   ELN {'ANR004': 'BND'} 
+   FAT3 {'AR001': 'INS', 'ANR003': 'INS'} †
+   GPHN {'AR001': 'INV', 'AR002': 'BND', 'ANR004': 'INS'} †
+   GTF2I {'AR002': 'BND'} 
+   IKBKB {'AR002': 'BND'} 
+   LSM14A {'AR001': 'BND'} 
+   PBX1 {'ANR004': 'BND'} †
+   PTPRD {'AR001': 'INS', 'AR002': 'BND', 'ANR004': 'INS'} †
+   SGK1 {'AR001': 'DEL'} 
+   SPECC1 {'ANR004': 'INS'} 
+   TFRC {'AR002': 'DEL', 'ANR003': 'DEL', 'ANR004': 'DEL'} 
+   TP63 {'ANR003': 'BND'} 
